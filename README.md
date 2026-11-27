@@ -1,6 +1,22 @@
 
 ## Releases
 
+## Cite
+
+The preprint manuscript can be cited as follows:
+
+```bibtex
+@misc{simanjuntak2026zimpafredphuzz,
+  title={{ZIMPAF} \& {RedPhuzz}: High-fidelity Web Application Fuzzing via Branch, Language Construct, and Function Call Monitoring},
+  author={Tennov Simanjuntak and Christoph Csallner},
+  year={2026},
+  eprint={2607.25012},
+  archivePrefix={arXiv},
+  primaryClass={cs.CR},
+  url={https://arxiv.org/abs/2607.25012}
+}
+```
+
 ### v1.2.1 (testing)
 - ZIMPAF has been tested on PHP 8.3.37, 8.4.27, and 8.5.12, all of which are patched against the PHP2Shell vulnerabilities.
 
