@@ -1,6 +1,9 @@
 
 ## Releases
 
+### v1.2.1 (testing)
+- ZIMPAF has been tested on PHP 8.3.37, 8.4.27, and 8.5.12, all of which are patched against the PHP2Shell vulnerabilities.
+
 ### v1.2.1 (2026-10-28)
 See ([RELEASE_NOTES] (https://github.com/tennovs/zimpaf/blob/main/RELEASE_NOTES.md)).
 
